@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Yashraj</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="icon" href="assets/logo.pnb.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- ====== Navbar ====== -->
+  <header class="navbar">
+    <div class="logo">Yashraj Narayan Prasad<span>.</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="menu-toggle">&#9776;</div>
+  </header>
+
+  <!-- ====== Home Section ====== -->
+  <section id="home" class="home">
+    <div class="home-content glass-card">
+      <h1>Hi, I'm <span>Yashraj</span></h1>
+      <h3>Web Developer & Designer</h3>
+      <p>I build modern and user-friendly web applications using HTML, CSS, and JavaScript.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section id="about" class="about glass-card">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <img src="assets/image.jpg" alt="Profile" class="about-img">
+      <div class="about-text">
+        <p>I'm a passionate web developer who loves creating modern and functional
+        websites using HTML, CSS, JavaScript, and Node.js. I enjoy learning new
+        technologies and building creative solutions for real-world problems.</p>
+      </div>
+    </div>
+  </section>
+<!-- Floating Download Button -->
+<a href="https://drive.google.com/file/d/1HeflKuXPcU2hfq-DhNciIRN6vMPCGOMt/view?usp=drive_link" 
+   id="floating-download" class="floating-download" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="white" viewBox="0 0 24 24">
+    <path d="M5 20h14v-2H5v2zm7-18l-5 5h3v4h4v-4h3l-5-5z"/>
+  </svg>
+</a>
+
+
+  <!-- ====== Skills Section ====== -->
+<section id="skills" class="skills glass-card">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills-container">
+    <div class="skill-card"><h3>HTML</h3></div>
+    <div class="skill-card"><h3>CSS</h3></div>
+    <div class="skill-card"><h3>JavaScript</h3></div>
+    <div class="skill-card"><h3>React</h3></div>
+  </div>
+</section>
+
+
+ <!-- ====== Projects Section ====== -->
+<section id="projects" class="projects glass-card">
+  <h2 class="section-title">Projects</h2>
+  <div class="projects-container">
+
+    <div class="project-card glass-card">
+      <img src="assets/project1.jpg" alt="E-commerce Website">
+      <div class="project-info">
+        <h3>E-commerce Website</h3>
+        <p>A full-featured shopping platform built with HTML, CSS, and JavaScript.</p>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME/ecommerce-project" target="_blank" class="btn code-btn">
+          <i class="fab fa-github"></i> View Code
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card glass-card">
+      <img src="https://via.placeholder.com/300x200" alt="Portfolio Website">
+      <div class="project-info">
+        <h3>Portfolio Site</h3>
+        <p>A personal portfolio website to showcase my projects and skills.</p>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME/portfolio-project" target="_blank" class="btn code-btn">
+          <i class="fab fa-github"></i> View Code
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card glass-card">
+      <img src="https://via.placeholder.com/300x200" alt="Weather App">
+      <div class="project-info">
+        <h3>Weather App</h3>
+        <p>A live weather forecast app using public APIs and dynamic UI.</p>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME/weather-app" target="_blank" class="btn code-btn">
+          <i class="fab fa-github"></i> View Code
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ====== Social Media Section ====== -->
+<section id="socials" class="socials glass-card">
+  <h2 class="section-title">Connect with Me</h2>
+  <div class="social-icons">
+    <a href="https://www.linkedin.com/in/yashraj-narayan-prasad-523110334" target="_blank" class="social linkedin">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn">
+    </a>
+    <a href="https://github.com/Yash191220" target="_blank" class="social github">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+    </a>
+    <a href="https://wa.me/9942125968" target="_blank" class="social whatsapp">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+  </div>
+</section>
+
+<!-- ====== Contact Section ====== -->
+<section id="contact" class="contact glass-card">
+  <h2 class="section-title">Contact Me</h2>
+
+  <form id="contact-form" class="contact-form">
+    <div class="field1">
+      <input type="text" name="title" id="title" placeholder="Subject">
+    </div>
+    <div class="field1">
+      <input type="text" name="from_name" id="from_name" placeholder="Your Name" required>
+    </div>
+    <div class="field1">
+      <input type="text" name="from_email" id="from_email" placeholder="Your Email" required>
+    </div>
+    <div class="field1">
+      <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+    </div>
+    <div class="field" style="display:none;">
+      <input type="text" name="time" id="time">
+    </div>
+
+    <input type="submit" id="button" value="Send Email" class="btn">
+  </form>
+</section>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script type="text/javascript">
+  emailjs.init('c8GP30mVy_tZxNRHf'); // Your public key
+</script>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer glass-card">
+    <p>© 2025 Yashraj Narayan Prasad. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
